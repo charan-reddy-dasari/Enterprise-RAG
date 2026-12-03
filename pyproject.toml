@@ -1,0 +1,32 @@
+[project]
+name = "productionscalerag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "=", email = "=" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.165.0",
+    "flashrank>=0.2.10",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.25",
+    "logfire>=6.1.0",
+    "pdfplumber>=0.11.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+productionscalerag = "productionscalerag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+ignore_no_config=true

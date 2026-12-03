@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+
+langgraph
+langchain-groq
+langchain-google-genai
+langchain-text-splitters
+
+qdrant-client
+sentence-transformers
+flashrank
+
+unstructured
+pypdf
+pdfplumber
+beautifulsoup4
+
+streamlit
+logfire[fastapi, requests]
